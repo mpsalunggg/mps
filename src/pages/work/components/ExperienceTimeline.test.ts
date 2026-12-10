@@ -6,7 +6,7 @@ describe('groupExperiences', () => {
     const groups = groupExperiences(workExperiences)
 
     it('collapses repeated companies into one entry', () => {
-        expect(workExperiences).toHaveLength(6)
+        expect(workExperiences).toHaveLength(5)
         expect(groups).toHaveLength(4)
     })
 
